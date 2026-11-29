@@ -1,0 +1,44 @@
+{
+  "balance": 2850.0,
+  "transactions": [
+    {
+      "id": "bc5311ce-9068-47fb-8563-b7414068db5e",
+      "type": "EXPENSE",
+      "category": "Продукты",
+      "amount": 500.0,
+      "timestamp": "2026-11-29T17:12:48.4576086",
+      "description": "Купил чипсов"
+    },
+    {
+      "id": "e7756dd4-419c-4cd9-ab48-2513c74189d1",
+      "type": "INCOME",
+      "category": "Зарплата",
+      "amount": 5000.0,
+      "timestamp": "2026-11-29T17:14:08.2751748",
+      "description": ""
+    },
+    {
+      "id": "78a135ac-cd9a-409b-9da3-8afc0597b7e1",
+      "type": "EXPENSE",
+      "category": "Продукты",
+      "amount": 1500.0,
+      "timestamp": "2026-11-29T17:15:24.0196906",
+      "description": "Овощи"
+    },
+    {
+      "id": "89fb922f-920b-4bef-8cc1-9eecdaba6c21",
+      "type": "EXPENSE",
+      "category": "Продукты",
+      "amount": 150.0,
+      "timestamp": "2026-11-29T17:15:36.2060703",
+      "description": "Шоколадка"
+    }
+  ],
+  "budgets": {
+    "Продукты": 2000.0
+  },
+  "categories": [
+    "Продукты",
+    "Зарплата"
+  ]
+}
